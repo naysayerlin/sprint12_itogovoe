@@ -33,8 +33,8 @@ func NewParcelService(store ParcelStore) ParcelService {
 func (s ParcelService) Register(client int, address string) (Parcel, error) {
 	parcel := Parcel{
 		Client:    client,
-		Status:    ParcelStatusRegistered,
 		Address:   address,
+		Status:    ParcelStatusRegistered,
 		CreatedAt: time.Now().UTC().Format(time.RFC3339),
 	}
 
